@@ -1,0 +1,117 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+.player{
+    width:400px;
+    background:#fff;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+.player h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.naat-info{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.naat-info h3{
+    color:#0f172a;
+}
+
+.naat-info p{
+    color:#666;
+}
+
+#progress{
+    width:100%;
+    margin:15px 0;
+    cursor:pointer;
+}
+
+.controls{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin:20px 0;
+}
+
+.controls button{
+    width:60px;
+    height:60px;
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+    font-size:24px;
+    background:#2563eb;
+    color:white;
+    transition:.3s;
+}
+
+.controls button:hover{
+    transform:scale(1.1);
+}
+
+.volume-box{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.volume-box input{
+    flex:1;
+}
+
+.time{
+    display:flex;
+    justify-content:space-between;
+    margin-top:10px;
+    color:#555;
+}
+
+#playlist{
+    list-style:none;
+    max-height:200px;
+    overflow-y:auto;
+}
+
+#playlist li{
+    padding:12px;
+    margin:5px 0;
+    background:#f1f5f9;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#playlist li:hover{
+    background:#dbeafe;
+}
+
+.active{
+    background:#2563eb !important;
+    color:white;
+}
+
+@media(max-width:450px){
+    .player{
+        width:95%;
+    }
+}
